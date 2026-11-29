@@ -1,0 +1,44 @@
+{
+  "id": "ch3-example",
+  "description": "Example Chapter 3 experiment: 2 local generators x 3 prompt variants x 1 source x 2 repeats",
+  "ownerEmail": "you@example.com",
+  "repeats": 2,
+  "generation": {
+    "temperature": 0.7,
+    "maxTokens": 4096,
+    "seed": 42,
+    "difficulty": "medium",
+    "questionCount": 5,
+    "questionTypes": ["single_choice"],
+    "excerptMaxChars": 12000,
+    "descriptionMaxChars": 6000
+  },
+  "generators": [
+    {
+      "id": "qwen3-8b",
+      "provider": "ollama",
+      "model": "qwen3:8b",
+      "modelDigest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "numCtx": 16384,
+      "think": false
+    },
+    {
+      "id": "qwen3-4b-instruct",
+      "provider": "ollama",
+      "model": "qwen3:4b-instruct",
+      "modelDigest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "numCtx": 16384
+    }
+  ],
+  "promptVariants": ["basic@1", "structured@1", "few-shot@1"],
+  "sources": [
+    {
+      "id": "history-cossacks",
+      "file": "sources/source_history_cossacks.txt",
+      "topic": "Історія українського козацтва та Гетьманщини",
+      "description": ""
+    }
+  ],
+  "analysis": { "backends": ["tfidf@1", "qwen3-embedding@1"] },
+  "maxInfrastructureAttempts": 3
+}

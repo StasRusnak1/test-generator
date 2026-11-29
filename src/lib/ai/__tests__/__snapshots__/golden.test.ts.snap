@@ -1,0 +1,1255 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N01' 'fully conforming single_choice, title…' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 3,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+      {
+        "correctAnswers": [
+          "A2",
+        ],
+        "explanation": "Пояснення 2",
+        "id": "q2",
+        "options": [
+          "A2",
+          "B2",
+          "C2",
+        ],
+        "text": "Питання 2?",
+        "type": "single_choice",
+      },
+      {
+        "correctAnswers": [
+          "A3",
+        ],
+        "explanation": "Пояснення 3",
+        "id": "q3",
+        "options": [
+          "A3",
+          "B3",
+          "C3",
+        ],
+        "text": "Питання 3?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N02' 'whitespace in id, text, options, answ…' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 2,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+      {
+        "correctAnswers": [
+          "A2",
+        ],
+        "explanation": "Пояснення 2",
+        "id": "q2",
+        "options": [
+          "A2",
+          "B2",
+          "C2",
+        ],
+        "text": "Питання 2?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N03' 'missing and blank ids' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 2,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q_1767225600000_0",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+      {
+        "correctAnswers": [
+          "A2",
+        ],
+        "explanation": "Пояснення 2",
+        "id": "q_1767225600000_1",
+        "options": [
+          "A2",
+          "B2",
+          "C2",
+        ],
+        "text": "Питання 2?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N04' 'empty option and duplicate options' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 2,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+      {
+        "correctAnswers": [
+          "A2",
+        ],
+        "explanation": "Пояснення 2",
+        "id": "q2",
+        "options": [
+          "A2",
+          "B2",
+          "C2",
+        ],
+        "text": "Питання 2?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N05' 'one correct answer not among options,…' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 2,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+      {
+        "correctAnswers": [
+          "A2",
+        ],
+        "explanation": "Пояснення 2",
+        "id": "q2",
+        "options": [
+          "A2",
+          "B2",
+          "C2",
+        ],
+        "text": "Питання 2?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N06' 'single_choice with two valid correct …' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 2,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "B1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+      {
+        "correctAnswers": [
+          "A2",
+        ],
+        "explanation": "Пояснення 2",
+        "id": "q2",
+        "options": [
+          "A2",
+          "B2",
+          "C2",
+        ],
+        "text": "Питання 2?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N07' 'single_choice without a correct answe…' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Для питання «Питання 1?…» не вказано правильну відповідь серед варіантів.",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N08' 'fewer than 2 options after dedupe' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Питання «Питання 1?…» має замало варіантів відповіді.",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N09' 'emitted multiple_choice while only si…' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 2,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+      {
+        "correctAnswers": [
+          "A2",
+        ],
+        "explanation": "Пояснення 2",
+        "id": "q2",
+        "options": [
+          "A2",
+          "B2",
+          "C2",
+        ],
+        "text": "Питання 2?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N10' 'more questions than requested' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 2,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+      {
+        "correctAnswers": [
+          "A2",
+        ],
+        "explanation": "Пояснення 2",
+        "id": "q2",
+        "options": [
+          "A2",
+          "B2",
+          "C2",
+        ],
+        "text": "Питання 2?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N11' 'fewer questions than requested' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Модель повернула лише 1 питань з 3. Спробуй ще раз або зменш кількість.",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N12' 'true_false answer and option variants' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 5,
+    "questionTypes": [
+      "true_false",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "true",
+        ],
+        "explanation": "e",
+        "id": "q1",
+        "options": [
+          "true",
+          "false",
+        ],
+        "text": "Т1",
+        "type": "true_false",
+      },
+      {
+        "correctAnswers": [
+          "false",
+        ],
+        "explanation": "e",
+        "id": "q2",
+        "options": [
+          "true",
+          "false",
+        ],
+        "text": "Т2",
+        "type": "true_false",
+      },
+      {
+        "correctAnswers": [
+          "false",
+        ],
+        "explanation": "e",
+        "id": "q3",
+        "options": [
+          "true",
+          "false",
+        ],
+        "text": "Т3",
+        "type": "true_false",
+      },
+      {
+        "correctAnswers": [
+          "false",
+        ],
+        "explanation": "e",
+        "id": "q4",
+        "options": [
+          "true",
+          "false",
+        ],
+        "text": "Т4",
+        "type": "true_false",
+      },
+      {
+        "correctAnswers": [
+          "true",
+        ],
+        "explanation": "e",
+        "id": "q5",
+        "options": [
+          "true",
+          "false",
+        ],
+        "text": "Т5",
+        "type": "true_false",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N13' 'short_answer with options and several…' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 1,
+    "questionTypes": [
+      "short_answer",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "Київ",
+        ],
+        "explanation": "e",
+        "id": "q1",
+        "options": [],
+        "text": "Столиця?",
+        "type": "short_answer",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N14' 'short_answer without an answer' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Немає правильної відповіді для короткої відповіді: «Столиця?…»",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N15a' 'empty topic falls back to title' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 1,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Козацька доба",
+    "topic": "Козацька доба",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N15b' 'empty topic and title fall back to hi…' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 1,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N15c' 'title differs from topic' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 1,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Козаччина",
+    "topic": "Козаччина",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N16' 'missing questionTypes and wrong quest…' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 2,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+      {
+        "correctAnswers": [
+          "A2",
+        ],
+        "explanation": "Пояснення 2",
+        "id": "q2",
+        "options": [
+          "A2",
+          "B2",
+          "C2",
+        ],
+        "text": "Питання 2?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N17' 'missing description and explanation' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "",
+    "difficulty": "medium",
+    "questionCount": 1,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N18' 'unknown extra keys are stripped' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 1,
+    "questionTypes": [
+      "single_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A1",
+        ],
+        "explanation": "Пояснення 1",
+        "id": "q1",
+        "options": [
+          "A1",
+          "B1",
+          "C1",
+        ],
+        "text": "Питання 1?",
+        "type": "single_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N19' 'missing title' 1`] = `
+{
+  "isError": true,
+  "isZodError": true,
+  "issues": [
+    {
+      "code": "invalid_type",
+      "expected": "string",
+      "message": "Invalid input: expected string, received undefined",
+      "path": [
+        "title",
+      ],
+    },
+  ],
+  "message": "[
+  {
+    "expected": "string",
+    "code": "invalid_type",
+    "path": [
+      "title"
+    ],
+    "message": "Invalid input: expected string, received undefined"
+  }
+]",
+  "name": "ZodError",
+  "threw": true,
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N20' 'unknown question type' 1`] = `
+{
+  "isError": true,
+  "isZodError": true,
+  "issues": [
+    {
+      "code": "invalid_value",
+      "message": "Invalid option: expected one of "single_choice"|"multiple_choice"|"true_false"|"short_answer"",
+      "path": [
+        "questions",
+        0,
+        "type",
+      ],
+      "values": [
+        "single_choice",
+        "multiple_choice",
+        "true_false",
+        "short_answer",
+      ],
+    },
+  ],
+  "message": "[
+  {
+    "code": "invalid_value",
+    "values": [
+      "single_choice",
+      "multiple_choice",
+      "true_false",
+      "short_answer"
+    ],
+    "path": [
+      "questions",
+      0,
+      "type"
+    ],
+    "message": "Invalid option: expected one of \\"single_choice\\"|\\"multiple_choice\\"|\\"true_false\\"|\\"short_answer\\""
+  }
+]",
+  "name": "ZodError",
+  "threw": true,
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N21a' 'root is an array' 1`] = `
+{
+  "isError": true,
+  "isZodError": true,
+  "issues": [
+    {
+      "code": "invalid_type",
+      "expected": "object",
+      "message": "Invalid input: expected object, received array",
+      "path": [],
+    },
+  ],
+  "message": "[
+  {
+    "expected": "object",
+    "code": "invalid_type",
+    "path": [],
+    "message": "Invalid input: expected object, received array"
+  }
+]",
+  "name": "ZodError",
+  "threw": true,
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N21b' 'root is null' 1`] = `
+{
+  "isError": true,
+  "isZodError": true,
+  "issues": [
+    {
+      "code": "invalid_type",
+      "expected": "object",
+      "message": "Invalid input: expected object, received null",
+      "path": [],
+    },
+  ],
+  "message": "[
+  {
+    "expected": "object",
+    "code": "invalid_type",
+    "path": [],
+    "message": "Invalid input: expected object, received null"
+  }
+]",
+  "name": "ZodError",
+  "threw": true,
+}
+`;
+
+exports[`golden: normalizeAiJsonToCreatePayload > 'N22' 'multiple_choice allowed: mixed valid …' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "description": "Тест з історії",
+    "difficulty": "medium",
+    "questionCount": 1,
+    "questionTypes": [
+      "multiple_choice",
+    ],
+    "questions": [
+      {
+        "correctAnswers": [
+          "A",
+          "C",
+        ],
+        "explanation": "e",
+        "id": "q1",
+        "options": [
+          "A",
+          "B",
+          "C",
+          "D",
+        ],
+        "text": "Оберіть усі правильні",
+        "type": "multiple_choice",
+      },
+    ],
+    "section": "",
+    "sourceType": "ai",
+    "title": "Історія України",
+    "topic": "Історія України",
+  },
+}
+`;
+
+exports[`golden: normalizeRegeneratedQuestionsJson > 'R01' 'correct count, clean' 1`] = `
+{
+  "threw": false,
+  "value": [
+    {
+      "correctAnswers": [
+        "A1",
+      ],
+      "explanation": "Пояснення 1",
+      "id": "q1",
+      "options": [
+        "A1",
+        "B1",
+        "C1",
+      ],
+      "text": "Питання 1?",
+      "type": "single_choice",
+    },
+    {
+      "correctAnswers": [
+        "A2",
+      ],
+      "explanation": "Пояснення 2",
+      "id": "q2",
+      "options": [
+        "A2",
+        "B2",
+        "C2",
+      ],
+      "text": "Питання 2?",
+      "type": "single_choice",
+    },
+  ],
+}
+`;
+
+exports[`golden: normalizeRegeneratedQuestionsJson > 'R02' 'count mismatch' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Модель повернула 3 питань замість 2. Спробуй ще раз.",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: normalizeRegeneratedQuestionsJson > 'R03' 'trims and a type replacement' 1`] = `
+{
+  "threw": false,
+  "value": [
+    {
+      "correctAnswers": [
+        "A1",
+      ],
+      "explanation": "Пояснення 1",
+      "id": "q1",
+      "options": [
+        "A1",
+        "B1",
+        "C1",
+      ],
+      "text": "Питання 1?",
+      "type": "single_choice",
+    },
+    {
+      "correctAnswers": [
+        "A2",
+      ],
+      "explanation": "Пояснення 2",
+      "id": "q2",
+      "options": [
+        "A2",
+        "B2",
+        "C2",
+      ],
+      "text": "Питання 2?",
+      "type": "single_choice",
+    },
+  ],
+}
+`;
+
+exports[`golden: normalizeRegeneratedQuestionsJson > 'R04' 'missing questions key' 1`] = `
+{
+  "isError": true,
+  "isZodError": true,
+  "issues": [
+    {
+      "code": "invalid_type",
+      "expected": "array",
+      "message": "Invalid input: expected array, received undefined",
+      "path": [
+        "questions",
+      ],
+    },
+  ],
+  "message": "[
+  {
+    "expected": "array",
+    "code": "invalid_type",
+    "path": [
+      "questions"
+    ],
+    "message": "Invalid input: expected array, received undefined"
+  }
+]",
+  "name": "ZodError",
+  "threw": true,
+}
+`;
+
+exports[`golden: normalizeRegeneratedQuestionsJson > 'R05' 'too few options' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Питання «Питання 1?…» має замало варіантів відповіді.",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P01' 'clean JSON object' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Коли почалася війна?",
+      },
+    ],
+    "title": "Друга світова війна",
+    "topic": "Друга світова війна",
+  },
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P02' 'JSON object with surrounding whitespa…' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Коли почалася війна?",
+      },
+    ],
+    "title": "Друга світова війна",
+    "topic": "Друга світова війна",
+  },
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P03' '\`\`\`json fenced object' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Коли почалася війна?",
+      },
+    ],
+    "title": "Друга світова війна",
+    "topic": "Друга світова війна",
+  },
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P04' '\`\`\` fenced object without language tag' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Коли почалася війна?",
+      },
+    ],
+    "title": "Друга світова війна",
+    "topic": "Друга світова війна",
+  },
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P05' '\`\`\`JSON fenced object (uppercase tag)' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Коли почалася війна?",
+      },
+    ],
+    "title": "Друга світова війна",
+    "topic": "Друга світова війна",
+  },
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P06' 'prose before and after the object' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Коли почалася війна?",
+      },
+    ],
+    "title": "Друга світова війна",
+    "topic": "Друга світова війна",
+  },
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P07' 'fenced object followed by trailing pr…' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "questions": [
+      {
+        "id": "q1",
+        "text": "Коли почалася війна?",
+      },
+    ],
+    "title": "Друга світова війна",
+    "topic": "Друга світова війна",
+  },
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P08' 'prose + fence with invalid JSON insid…' 1`] = `
+{
+  "threw": false,
+  "value": {
+    "note": "\`\`\`json {broken \`\`\`",
+    "title": "Тест",
+  },
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P09' 'empty string' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Порожня відповідь моделі",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P10' 'whitespace only' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Порожня відповідь моделі",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P11' 'text without JSON' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Модель повернула некоректний JSON",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P12' 'JSON truncated by max_tokens' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Модель повернула некоректний JSON",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P13' 'two separate objects in one text' 1`] = `
+{
+  "isError": true,
+  "isZodError": false,
+  "issues": undefined,
+  "message": "Модель повернула некоректний JSON",
+  "name": "Error",
+  "threw": true,
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P14' 'top-level array' 1`] = `
+{
+  "threw": false,
+  "value": [
+    {
+      "id": "q1",
+    },
+    {
+      "id": "q2",
+    },
+  ],
+}
+`;
+
+exports[`golden: parseJsonFromLlmOutput > 'P15' 'JSON string literal' 1`] = `
+{
+  "threw": false,
+  "value": "просто рядок",
+}
+`;

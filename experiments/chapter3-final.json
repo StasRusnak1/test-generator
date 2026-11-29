@@ -1,0 +1,55 @@
+{
+  "id": "ch3-final-1",
+  "description": "Final Chapter 3 experiment: 2 local generators x 3 prompt variants x 3 sources x 3 repeats (seeds 42, 43, 44) = 54 generations, 10 single_choice questions each",
+  "ownerEmail": "cnfchecyfr@gmail.com",
+  "repeats": 3,
+  "generation": {
+    "temperature": 0.7,
+    "maxTokens": 8192,
+    "baseSeed": 42,
+    "difficulty": "medium",
+    "questionCount": 10,
+    "questionTypes": ["single_choice"],
+    "excerptMaxChars": 20000,
+    "descriptionMaxChars": 6000
+  },
+  "generators": [
+    {
+      "id": "qwen3-4b-instruct",
+      "provider": "ollama",
+      "model": "qwen3:4b-instruct",
+      "modelDigest": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+      "numCtx": 16384
+    },
+    {
+      "id": "gemma3-4b",
+      "provider": "ollama",
+      "model": "gemma3:4b",
+      "modelDigest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+      "numCtx": 16384
+    }
+  ],
+  "promptVariants": ["basic@1", "structured@1", "few-shot@1"],
+  "sources": [
+    {
+      "id": "history-cossacks",
+      "file": "sources/source_history_cossacks.txt",
+      "topic": "Історія українського козацтва та Гетьманщини",
+      "description": ""
+    },
+    {
+      "id": "computer-networks",
+      "file": "sources/source_computer_networks.txt",
+      "topic": "Основи комп'ютерних мереж і передавання даних",
+      "description": ""
+    },
+    {
+      "id": "molecular-biology",
+      "file": "sources/source_molecular_biology.txt",
+      "topic": "Основи молекулярної біології та генетики",
+      "description": ""
+    }
+  ],
+  "analysis": { "backends": ["tfidf@1", "qwen3-embedding@1"] },
+  "maxInfrastructureAttempts": 3
+}
